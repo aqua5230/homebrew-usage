@@ -1,6 +1,6 @@
 cask "usage" do
-  version "0.35.5"
-  sha256 "357b23f6a9cf6c570a274b1e393cbd45706cbbaeea39f139eb0e41408ac6d21b"
+  version "0.35.6"
+  sha256 "1f3f4db3013bdf49c7ff295b4be0903fcf164492b5f83feead4c8ecb619fb6df"
 
   url "https://github.com/aqua5230/usage/releases/download/v#{version}/usage.app.zip"
   name "usage"
