@@ -7,6 +7,7 @@ cask "usage" do
   desc "Menu bar monitor for Claude Code, Codex, and Antigravity quota"
   homepage "https://github.com/aqua5230/usage"
 
+  auto_updates true
   depends_on :macos
 
   app "usage.app"
